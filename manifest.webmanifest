@@ -1,0 +1,18 @@
+{
+  "name": "Our Scrapbook — Kenangan Kita Berdua",
+  "short_name": "Scrapbook",
+  "description": "Scrapbook kenangan, album buku, chat, lokasi kita, dan daftar impian berdua.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#faf6f1",
+  "theme_color": "#7a1e2c",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
